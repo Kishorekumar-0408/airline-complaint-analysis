@@ -1,0 +1,22 @@
+data:
+  raw_path: data/raw/airline_reviews.csv
+  processed_path: data/processed/cleaned.csv
+
+model:
+  type: ml
+  name: logistic_regression
+
+tfidf:
+  max_features: 5000
+  ngram_range: [1, 2]
+
+training:
+  test_size: 0.2
+  random_state: 42
+
+labels:
+  severity:
+    - low
+    - medium
+    - high
+    - critical
